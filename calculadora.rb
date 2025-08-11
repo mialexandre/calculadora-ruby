@@ -22,11 +22,11 @@ puts "Este programa se trata de uma calculadora!"
 
 puts "Informe o primeiro número: "
 primeiro_numero = gets.chomp.to_f
-system = "clear"
+system('clear')
 
 puts "Informe o segundo número: "
 segundo_numero = gets.chomp.to_f
-system = "clear"
+system('clear')
 
 soma = somar(primeiro_numero, segundo_numero)
 subtracao = subtrair(primeiro_numero, segundo_numero)
